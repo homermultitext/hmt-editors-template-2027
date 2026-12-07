@@ -1,7 +1,7 @@
 #!citerelationset
-urn|urn:cite2:hmt:dse.v1:msA_sch1
+urn|urn:cite2:hmt:hmtdse.v1:all
 label|Collection of DSE records for scholia to book 1, Venetus A
-psg|img|surface
+passage|imageroi|surface
 
 urn:cts:greekLit:tlg5026.msA.hmt:1.1|urn:cite2:hmt:vaimg.2017a:VA012RN_0013@0.1541,0.1199,0.6348,0.0663|urn:cite2:hmt:msA.v1:12r
 urn:cts:greekLit:tlg5026.msA.hmt:1.2|urn:cite2:hmt:vaimg.2017a:VA012RN_0013@0.16265750,0.17631881,0.62733868,0.02494266|urn:cite2:hmt:msA.v1:12r
