@@ -1,9 +1,16 @@
 urn|file|citation
 
 
+// Other texts
+urn:cts:hmt:aristonicus.signs.msA:|editions/other/aristonicus.xml|simpleAb
+urn:cts:greekLit:tlg4036.tlg023.va:|editions/other/proclus.xml|TEIDivAb
+
+
+// Iliad Book 1
 urn:cts:greekLit:tlg0012.tlg001.msA:1|editions/iliad/VenetusA-Iliad-01.xml|TEIDivLine
 
 
+// Scholia Book 1
 urn:cts:greekLit:tlg5026.msA.hmt:1|editions/scholia/VenetusA-Scholia-01.xml|TEIThreeDivsGrouped
 urn:cts:greekLit:tlg5026.msAim.hmt:1|editions/scholia/VenetusA-Scholia-01.xml|TEIThreeDivsGrouped
 urn:cts:greekLit:tlg5026.msAint.hmt:1|editions/scholia/VenetusA-Scholia-01.xml|TEIThreeDivsGrouped
@@ -13,10 +20,10 @@ urn:cts:greekLit:tlg5026.msAil.hmt:1|editions/scholia/VenetusA-Scholia-01.xml|TE
 
 
 
-
+// Iliad Book 2
 urn:cts:greekLit:tlg0012.tlg001.msA:2|editions/iliad/VenetusA-Iliad-02.xml|TEIDivLine
 
-
+// Scholia Book 1
 urn:cts:greekLit:tlg5026.msA.hmt:2|editions/scholia/VenetusA-Scholia-02.xml|TEIThreeDivsGrouped
 urn:cts:greekLit:tlg5026.msAim.hmt:2|editions/scholia/VenetusA-Scholia-02.xml|TEIThreeDivsGrouped
 urn:cts:greekLit:tlg5026.msAint.hmt:2|editions/scholia/VenetusA-Scholia-02.xml|TEIThreeDivsGrouped
