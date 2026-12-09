@@ -26,10 +26,10 @@
     
     <div n="Homer">
         <!-- 1 recto -->
-        <ab n="title">‡ <persName n="urn:cite:hmt:pers.pers780">Πρόκλου</persName>
+        <ab n="title">‡ <persName n="urn:cite2:hmt:pers.v1:pers780">Πρόκλου</persName>
             <title>Χρηστομαθίας</title> γραμματικῆς τῶν εἰς <num value="4">Δ</num>
             διῃρημένων τὸ <num value="1">Α</num>
-            <persName n="urn:cite:hmt:pers.pers17">Ὁμήρου</persName>: χρόνοι: βίος:
+            <persName n="urn:cite2:hmt:pers.v1:pers17">Ὁμήρου</persName>: χρόνοι: βίος:
             χαρακτηρ: ἀναγραφὴ ποιημάτων ⁑
         </ab>
         <ab n="1">ἐπῶν ποιηταὶ γεγόνασϊ πολλοὶ 
